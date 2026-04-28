@@ -1,0 +1,48 @@
+# ── Python ────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── uv ────────────────────────────────────────────────────────
+# Keep uv.lock — ensures reproducible installs across machines
+# .python-version  ← keep if present
+
+# ── Environment ───────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+# Keep .env.example — it's a safe template with no secrets
+
+# ── Frontend ──────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# ── Runtime / logs ────────────────────────────────────────────
+*.log
+*.pid
+/tmp/
+.apollo-setup-complete
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── IDE ───────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Temporal ──────────────────────────────────────────────────
+# Local Temporal data (if using persistent mode)
+temporal-data/
