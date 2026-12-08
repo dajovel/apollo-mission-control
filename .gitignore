@@ -46,3 +46,11 @@ frontend/.cache/
 # ── Temporal ──────────────────────────────────────────────────
 # Local Temporal data (if using persistent mode)
 temporal-data/
+
+# ── Credentials (never commit) ────────────────────────────────
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
